@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 07:01:16",
+  "generated_at": "2026-12-24 17:01:02",
   "model_threshold": 0.33,
   "scoring": {
     "formula": "50 + 15*z_prob + 20*(teknikal_norm - 0.45)",
